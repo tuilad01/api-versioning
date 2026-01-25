@@ -1,4 +1,4 @@
-using api_versioning.Data;
+using api_versioning.Models;
 using Asp.Versioning;
 using NLog;
 using NLog.Web;

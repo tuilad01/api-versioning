@@ -1,4 +1,4 @@
-namespace api_versioning.Data
+namespace api_versioning.Dto
 {
     public class WeatherForecast
     {

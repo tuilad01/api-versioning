@@ -1,4 +1,4 @@
-﻿using api_versioning.Data;
+﻿using api_versioning.Models;
 
 namespace api_versioning.Services
 {

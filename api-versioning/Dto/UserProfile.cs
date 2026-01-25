@@ -1,6 +1,7 @@
-﻿using AutoMapper;
+﻿using api_versioning.Models;
+using AutoMapper;
 
-namespace api_versioning.Data
+namespace api_versioning.Dto
 {
     public class UserProfile : Profile
     {

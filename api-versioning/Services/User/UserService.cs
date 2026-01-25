@@ -1,4 +1,4 @@
-﻿using api_versioning.Data;
+﻿using api_versioning.Models;
 using Microsoft.EntityFrameworkCore;
 
 namespace api_versioning.Services

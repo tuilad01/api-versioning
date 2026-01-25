@@ -1,0 +1,76 @@
+2026-01-25 13:41:40.3081 Info Registered target NLog.Targets.FileTarget(Name=allfile)
+2026-01-25 13:41:40.3360 Info Registered target NLog.Targets.FileTarget(Name=ownFile-web)
+2026-01-25 13:41:40.3360 Info Registered target NLog.Targets.ConsoleTarget(Name=lifetimeConsole)
+2026-01-25 13:41:40.3381 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
+2026-01-25 13:41:40.3797 Info Configuration initialized: TargetNames=allfile, lifetimeConsole, ownFile-web, ConfigItems=54, AutoReload=true, FilePath=/Users/dattruong/Learning/AspNetCore/api-versioning/api-versioning/bin/Debug/net10.0/nlog.config
+2026-01-25 13:41:40.8175 Info LogFactory shutting down ...
+2026-01-25 13:41:40.8176 Info Closing old configuration.
+2026-01-25 13:41:40.8201 Info LogFactory shutdown completed.
+2026-01-25 13:42:00.8889 Info Registered target NLog.Targets.FileTarget(Name=allfile)
+2026-01-25 13:42:00.9073 Info Registered target NLog.Targets.FileTarget(Name=ownFile-web)
+2026-01-25 13:42:00.9073 Info Registered target NLog.Targets.ConsoleTarget(Name=lifetimeConsole)
+2026-01-25 13:42:00.9095 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
+2026-01-25 13:42:00.9465 Info Configuration initialized: TargetNames=allfile, lifetimeConsole, ownFile-web, ConfigItems=54, AutoReload=true, FilePath=/Users/dattruong/Learning/AspNetCore/api-versioning/api-versioning/bin/Debug/net10.0/nlog.config
+2026-01-25 13:42:01.4892 Info LogFactory shutting down ...
+2026-01-25 13:42:01.4892 Info Closing old configuration.
+2026-01-25 13:42:01.4925 Info LogFactory shutdown completed.
+2026-01-25 13:48:07.3114 Info Registered target NLog.Targets.FileTarget(Name=allfile)
+2026-01-25 13:48:07.3297 Info Registered target NLog.Targets.FileTarget(Name=ownFile-web)
+2026-01-25 13:48:07.3299 Info Registered target NLog.Targets.ConsoleTarget(Name=lifetimeConsole)
+2026-01-25 13:48:07.3318 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
+2026-01-25 13:48:07.3767 Info Configuration initialized: TargetNames=allfile, lifetimeConsole, ownFile-web, ConfigItems=54, AutoReload=true, FilePath=/Users/dattruong/Learning/AspNetCore/api-versioning/api-versioning/bin/Debug/net10.0/nlog.config
+2026-01-25 13:48:10.6632 Info Registered target NLog.Targets.FileTarget(Name=allfile)
+2026-01-25 13:48:10.6812 Info Registered target NLog.Targets.FileTarget(Name=ownFile-web)
+2026-01-25 13:48:10.6812 Info Registered target NLog.Targets.ConsoleTarget(Name=lifetimeConsole)
+2026-01-25 13:48:10.6833 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
+2026-01-25 13:48:10.7252 Info Configuration initialized: TargetNames=allfile, lifetimeConsole, ownFile-web, ConfigItems=54, AutoReload=true, FilePath=/Users/dattruong/Learning/AspNetCore/api-versioning/api-versioning/bin/Debug/net10.0/nlog.config
+2026-01-25 13:51:57.5882 Info Registered target NLog.Targets.FileTarget(Name=allfile)
+2026-01-25 13:51:57.6022 Info Registered target NLog.Targets.FileTarget(Name=ownFile-web)
+2026-01-25 13:51:57.6022 Info Registered target NLog.Targets.ConsoleTarget(Name=lifetimeConsole)
+2026-01-25 13:51:57.6041 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
+2026-01-25 13:51:57.6794 Info Configuration initialized: TargetNames=allfile, lifetimeConsole, ownFile-web, ConfigItems=54, AutoReload=true, FilePath=/Users/dattruong/Learning/AspNetCore/api-versioning/api-versioning/bin/Debug/net10.0/nlog.config
+2026-01-25 13:51:57.7373 Info LogFactory shutting down ...
+2026-01-25 13:51:57.7373 Info Closing old configuration.
+2026-01-25 13:51:57.7403 Info LogFactory shutdown completed.
+2026-01-25 13:51:58.0455 Info AppDomain Shutting down. LogFactory closing...
+2026-01-25 13:51:58.0459 Info LogFactory has been disposed.
+2026-01-25 13:53:02.0352 Info Registered target NLog.Targets.FileTarget(Name=allfile)
+2026-01-25 13:53:02.0585 Info Registered target NLog.Targets.FileTarget(Name=ownFile-web)
+2026-01-25 13:53:02.0585 Info Registered target NLog.Targets.ConsoleTarget(Name=lifetimeConsole)
+2026-01-25 13:53:02.0607 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
+2026-01-25 13:53:02.0972 Info Configuration initialized: TargetNames=allfile, lifetimeConsole, ownFile-web, ConfigItems=54, AutoReload=true, FilePath=/Users/dattruong/Learning/AspNetCore/api-versioning/api-versioning/bin/Debug/net10.0/nlog.config
+2026-01-25 13:53:02.1599 Info LogFactory shutting down ...
+2026-01-25 13:53:02.1599 Info Closing old configuration.
+2026-01-25 13:53:02.1630 Info LogFactory shutdown completed.
+2026-01-25 13:53:02.5141 Info AppDomain Shutting down. LogFactory closing...
+2026-01-25 13:53:02.5141 Info LogFactory has been disposed.
+2026-01-25 13:53:08.4091 Info Registered target NLog.Targets.FileTarget(Name=allfile)
+2026-01-25 13:53:08.4318 Info Registered target NLog.Targets.FileTarget(Name=ownFile-web)
+2026-01-25 13:53:08.4318 Info Registered target NLog.Targets.ConsoleTarget(Name=lifetimeConsole)
+2026-01-25 13:53:08.4338 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
+2026-01-25 13:53:08.4681 Info Configuration initialized: TargetNames=allfile, lifetimeConsole, ownFile-web, ConfigItems=54, AutoReload=true, FilePath=/Users/dattruong/Learning/AspNetCore/api-versioning/api-versioning/bin/Debug/net10.0/nlog.config
+2026-01-25 13:53:08.5264 Info LogFactory shutting down ...
+2026-01-25 13:53:08.5265 Info Closing old configuration.
+2026-01-25 13:53:08.5294 Info LogFactory shutdown completed.
+2026-01-25 13:53:09.0418 Info AppDomain Shutting down. LogFactory closing...
+2026-01-25 13:53:09.0418 Info LogFactory has been disposed.
+2026-01-25 13:54:01.0461 Info Registered target NLog.Targets.FileTarget(Name=allfile)
+2026-01-25 13:54:01.0724 Info Registered target NLog.Targets.FileTarget(Name=ownFile-web)
+2026-01-25 13:54:01.0724 Info Registered target NLog.Targets.ConsoleTarget(Name=lifetimeConsole)
+2026-01-25 13:54:01.0742 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
+2026-01-25 13:54:01.1058 Info Configuration initialized: TargetNames=allfile, lifetimeConsole, ownFile-web, ConfigItems=54, AutoReload=true, FilePath=/Users/dattruong/Learning/AspNetCore/api-versioning/api-versioning/bin/Debug/net10.0/nlog.config
+2026-01-25 13:59:58.6069 Info LogFactory shutting down ...
+2026-01-25 13:59:58.6083 Info Closing old configuration.
+2026-01-25 13:59:58.6123 Info LogFactory shutdown completed.
+2026-01-25 13:59:58.6123 Info AppDomain Shutting down. LogFactory closing...
+2026-01-25 13:59:58.6134 Info LogFactory has been disposed.
+2026-01-25 14:00:21.0137 Info Registered target NLog.Targets.FileTarget(Name=allfile)
+2026-01-25 14:00:21.0335 Info Registered target NLog.Targets.FileTarget(Name=ownFile-web)
+2026-01-25 14:00:21.0335 Info Registered target NLog.Targets.ConsoleTarget(Name=lifetimeConsole)
+2026-01-25 14:00:21.0358 Info NLog, Version=6.0.0.0, Culture=neutral, PublicKeyToken=5120e14c03d0593c. File version: 6.0.6.4706. Product version: 6.0.6+1913a823347d47c0b004ce714af74436261daf20. GlobalAssemblyCache: False
+2026-01-25 14:00:21.0796 Info Configuration initialized: TargetNames=allfile, lifetimeConsole, ownFile-web, ConfigItems=54, AutoReload=true, FilePath=/Users/dattruong/Learning/AspNetCore/api-versioning/api-versioning/bin/Debug/net10.0/nlog.config
+2026-01-25 14:27:55.8343 Info LogFactory shutting down ...
+2026-01-25 14:27:55.8361 Info Closing old configuration.
+2026-01-25 14:27:55.8434 Info AppDomain Shutting down. LogFactory closing...
+2026-01-25 14:27:55.8450 Info LogFactory shutdown completed.
+2026-01-25 14:27:55.8450 Info LogFactory has been disposed.

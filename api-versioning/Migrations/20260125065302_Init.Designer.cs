@@ -12,8 +12,8 @@ using api_versioning.Models;
 namespace api_versioning.Migrations
 {
     [DbContext(typeof(ApiVersioningDbContext))]
-    [Migration("20260124160947_UserRolePermission")]
-    partial class UserRolePermission
+    [Migration("20260125065302_Init")]
+    partial class Init
     {
         /// <inheritdoc />
         protected override void BuildTargetModel(ModelBuilder modelBuilder)
@@ -39,7 +39,7 @@ namespace api_versioning.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("permission");
+                    b.ToTable("permissions");
                 });
 
             modelBuilder.Entity("api_versioning.Models.Role", b =>
@@ -72,7 +72,7 @@ namespace api_versioning.Migrations
                     b.HasIndex("Code")
                         .IsUnique();
 
-                    b.ToTable("role");
+                    b.ToTable("roles");
                 });
 
             modelBuilder.Entity("api_versioning.Models.RolePermission", b =>
@@ -89,7 +89,7 @@ namespace api_versioning.Migrations
 
                     b.HasIndex("PermissionId");
 
-                    b.ToTable("rolepermission");
+                    b.ToTable("rolepermissions");
                 });
 
             modelBuilder.Entity("api_versioning.Models.User", b =>
@@ -143,7 +143,7 @@ namespace api_versioning.Migrations
 
                     b.HasIndex("RoleId");
 
-                    b.ToTable("userrole");
+                    b.ToTable("userroles");
                 });
 
             modelBuilder.Entity("api_versioning.Models.RolePermission", b =>

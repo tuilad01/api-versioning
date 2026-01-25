@@ -6,47 +6,13 @@ using Microsoft.EntityFrameworkCore.Migrations;
 namespace api_versioning.Migrations
 {
     /// <inheritdoc />
-    public partial class UserRolePermission : Migration
+    public partial class Init : Migration
     {
         /// <inheritdoc />
         protected override void Up(MigrationBuilder migrationBuilder)
         {
-            migrationBuilder.RenameColumn(
-                name: "Phone",
-                table: "users",
-                newName: "phone");
-
-            migrationBuilder.RenameColumn(
-                name: "Name",
-                table: "users",
-                newName: "name");
-
-            migrationBuilder.RenameColumn(
-                name: "Email",
-                table: "users",
-                newName: "email");
-
-            migrationBuilder.RenameColumn(
-                name: "Id",
-                table: "users",
-                newName: "id");
-
-            migrationBuilder.AddColumn<DateTime>(
-                name: "createdat",
-                table: "users",
-                type: "timestamp with time zone",
-                nullable: false,
-                defaultValue: new DateTime(1, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified));
-
-            migrationBuilder.AddColumn<DateTime>(
-                name: "updatedat",
-                table: "users",
-                type: "timestamp with time zone",
-                nullable: false,
-                defaultValue: new DateTime(1, 1, 1, 0, 0, 0, 0, DateTimeKind.Unspecified));
-
             migrationBuilder.CreateTable(
-                name: "permission",
+                name: "permissions",
                 columns: table => new
                 {
                     id = table.Column<Guid>(type: "uuid", nullable: false),
@@ -54,11 +20,11 @@ namespace api_versioning.Migrations
                 },
                 constraints: table =>
                 {
-                    table.PrimaryKey("PK_permission", x => x.id);
+                    table.PrimaryKey("PK_permissions", x => x.id);
                 });
 
             migrationBuilder.CreateTable(
-                name: "role",
+                name: "roles",
                 columns: table => new
                 {
                     id = table.Column<Guid>(type: "uuid", nullable: false),
@@ -69,11 +35,27 @@ namespace api_versioning.Migrations
                 },
                 constraints: table =>
                 {
-                    table.PrimaryKey("PK_role", x => x.id);
+                    table.PrimaryKey("PK_roles", x => x.id);
                 });
 
             migrationBuilder.CreateTable(
-                name: "rolepermission",
+                name: "users",
+                columns: table => new
+                {
+                    id = table.Column<Guid>(type: "uuid", nullable: false),
+                    name = table.Column<string>(type: "text", nullable: false),
+                    email = table.Column<string>(type: "text", nullable: true),
+                    phone = table.Column<string>(type: "text", nullable: true),
+                    createdat = table.Column<DateTime>(type: "timestamp with time zone", nullable: false),
+                    updatedat = table.Column<DateTime>(type: "timestamp with time zone", nullable: false)
+                },
+                constraints: table =>
+                {
+                    table.PrimaryKey("PK_users", x => x.id);
+                });
+
+            migrationBuilder.CreateTable(
+                name: "rolepermissions",
                 columns: table => new
                 {
                     roleid = table.Column<Guid>(type: "uuid", nullable: false),
@@ -81,23 +63,23 @@ namespace api_versioning.Migrations
                 },
                 constraints: table =>
                 {
-                    table.PrimaryKey("PK_rolepermission", x => new { x.roleid, x.permissionid });
+                    table.PrimaryKey("PK_rolepermissions", x => new { x.roleid, x.permissionid });
                     table.ForeignKey(
-                        name: "FK_rolepermission_permission_permissionid",
+                        name: "FK_rolepermissions_permissions_permissionid",
                         column: x => x.permissionid,
-                        principalTable: "permission",
+                        principalTable: "permissions",
                         principalColumn: "id",
                         onDelete: ReferentialAction.Cascade);
                     table.ForeignKey(
-                        name: "FK_rolepermission_role_roleid",
+                        name: "FK_rolepermissions_roles_roleid",
                         column: x => x.roleid,
-                        principalTable: "role",
+                        principalTable: "roles",
                         principalColumn: "id",
                         onDelete: ReferentialAction.Cascade);
                 });
 
             migrationBuilder.CreateTable(
-                name: "userrole",
+                name: "userroles",
                 columns: table => new
                 {
                     userid = table.Column<Guid>(type: "uuid", nullable: false),
@@ -106,15 +88,15 @@ namespace api_versioning.Migrations
                 },
                 constraints: table =>
                 {
-                    table.PrimaryKey("PK_userrole", x => new { x.userid, x.roleid });
+                    table.PrimaryKey("PK_userroles", x => new { x.userid, x.roleid });
                     table.ForeignKey(
-                        name: "FK_userrole_role_roleid",
+                        name: "FK_userroles_roles_roleid",
                         column: x => x.roleid,
-                        principalTable: "role",
+                        principalTable: "roles",
                         principalColumn: "id",
                         onDelete: ReferentialAction.Cascade);
                     table.ForeignKey(
-                        name: "FK_userrole_users_userid",
+                        name: "FK_userroles_users_userid",
                         column: x => x.userid,
                         principalTable: "users",
                         principalColumn: "id",
@@ -122,19 +104,19 @@ namespace api_versioning.Migrations
                 });
 
             migrationBuilder.CreateIndex(
-                name: "IX_role_code",
-                table: "role",
+                name: "IX_rolepermissions_permissionid",
+                table: "rolepermissions",
+                column: "permissionid");
+
+            migrationBuilder.CreateIndex(
+                name: "IX_roles_code",
+                table: "roles",
                 column: "code",
                 unique: true);
 
             migrationBuilder.CreateIndex(
-                name: "IX_rolepermission_permissionid",
-                table: "rolepermission",
-                column: "permissionid");
-
-            migrationBuilder.CreateIndex(
-                name: "IX_userrole_roleid",
-                table: "userrole",
+                name: "IX_userroles_roleid",
+                table: "userroles",
                 column: "roleid");
         }
 
@@ -142,44 +124,19 @@ namespace api_versioning.Migrations
         protected override void Down(MigrationBuilder migrationBuilder)
         {
             migrationBuilder.DropTable(
-                name: "rolepermission");
+                name: "rolepermissions");
 
             migrationBuilder.DropTable(
-                name: "userrole");
+                name: "userroles");
 
             migrationBuilder.DropTable(
-                name: "permission");
+                name: "permissions");
 
             migrationBuilder.DropTable(
-                name: "role");
+                name: "roles");
 
-            migrationBuilder.DropColumn(
-                name: "createdat",
-                table: "users");
-
-            migrationBuilder.DropColumn(
-                name: "updatedat",
-                table: "users");
-
-            migrationBuilder.RenameColumn(
-                name: "phone",
-                table: "users",
-                newName: "Phone");
-
-            migrationBuilder.RenameColumn(
-                name: "name",
-                table: "users",
-                newName: "Name");
-
-            migrationBuilder.RenameColumn(
-                name: "email",
-                table: "users",
-                newName: "Email");
-
-            migrationBuilder.RenameColumn(
-                name: "id",
-                table: "users",
-                newName: "Id");
+            migrationBuilder.DropTable(
+                name: "users");
         }
     }
 }

@@ -12,12 +12,12 @@ namespace api_versioning.Controllers
     [ApiVersion(1.0)]
     [Route("api/[controller]")]
     [ApiController]
-    public class UsersController : ControllerBase
+    public class UserController : ControllerBase
     {
         private readonly IEnumerable<User> users;
         private readonly IMapper _mapper;
         private readonly ApiVersioningDbContext _context;
-        public UsersController(IMapper mapper, ApiVersioningDbContext context)
+        public UserController(IMapper mapper, ApiVersioningDbContext context)
         {
             _mapper = mapper;
             _context = context;

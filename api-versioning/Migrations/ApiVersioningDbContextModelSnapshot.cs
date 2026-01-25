@@ -36,7 +36,7 @@ namespace api_versioning.Migrations
 
                     b.HasKey("Id");
 
-                    b.ToTable("permission");
+                    b.ToTable("permissions");
                 });
 
             modelBuilder.Entity("api_versioning.Models.Role", b =>
@@ -69,7 +69,7 @@ namespace api_versioning.Migrations
                     b.HasIndex("Code")
                         .IsUnique();
 
-                    b.ToTable("role");
+                    b.ToTable("roles");
                 });
 
             modelBuilder.Entity("api_versioning.Models.RolePermission", b =>
@@ -86,7 +86,7 @@ namespace api_versioning.Migrations
 
                     b.HasIndex("PermissionId");
 
-                    b.ToTable("rolepermission");
+                    b.ToTable("rolepermissions");
                 });
 
             modelBuilder.Entity("api_versioning.Models.User", b =>
@@ -140,7 +140,7 @@ namespace api_versioning.Migrations
 
                     b.HasIndex("RoleId");
 
-                    b.ToTable("userrole");
+                    b.ToTable("userroles");
                 });
 
             modelBuilder.Entity("api_versioning.Models.RolePermission", b =>

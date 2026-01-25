@@ -1,3 +1,4 @@
+using api_versioning.Config;
 using api_versioning.Models;
 using Asp.Versioning;
 using NLog;
@@ -54,46 +55,26 @@ try
 
     var app = builder.Build();
 
+    app.UseInitializationData();
+
     // Configure the HTTP request pipeline.
     if (app.Environment.IsDevelopment())
     {
         app.MapOpenApi();
-        app.UseSwaggerUI();
+        app.UseSwaggerUI(options =>
+        {
+            options.SwaggerEndpoint("/openapi/v1.json", "v1");
+            options.RoutePrefix = "swaggerui";
+        });
     }
 
     app.UseAuthorization();
 
     app.MapControllers();
 
-    using (var scope = app.Services.CreateScope())
-    {
-        var context = scope.ServiceProvider.GetRequiredService<ApiVersioningDbContext>();
-
-        if (!context.Users.Any())
-        {
-            context.Users.AddRange(
-                new User
-                {
-                    Id = Guid.NewGuid(),
-                    Name = "Admin",
-                    Email = "admin@example.com",
-                    Phone = "123456789"
-                },
-                new User
-                {
-                    Id = Guid.NewGuid(),
-                    Name = "Admin2",
-                    Email = "admin2@example.com",
-                    Phone = "123456789"
-                }
-            );
-
-            context.SaveChanges();
-        }
-    }
-
     app.Run();
-} catch (Exception ex)
+}
+catch (Exception ex)
 {
     logger.Error(ex, "Stopped program because of exception");
     throw;
